@@ -1,0 +1,19 @@
+{
+  "id": "CIC_IDS_FedCLASS_budget_final_s123",
+  "dataset": "CIC_IDS",
+  "arm": "FedCLASS",
+  "seed": 123,
+  "schedule": [
+    5,
+    5,
+    10
+  ],
+  "role": "budget_final",
+  "config": {
+    "lr": 0.01,
+    "alpha": 1.0,
+    "T_old": 5.0,
+    "T_new": 3.0
+  },
+  "policy": "back"
+}

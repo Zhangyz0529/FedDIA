@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "samples": 22366,
+  "raw_joint_input_hashes_verified": 22366,
+  "cross_split_intersections": {
+    "session_id:train-val": 0,
+    "session_id:train-test": 0,
+    "session_id:val-test": 0,
+    "source_group_id:train-val": 0,
+    "source_group_id:train-test": 0,
+    "source_group_id:val-test": 0,
+    "split_group_id:train-val": 0,
+    "split_group_id:train-test": 0,
+    "split_group_id:val-test": 0,
+    "content_hash:train-val": 0,
+    "content_hash:train-test": 0,
+    "content_hash:val-test": 0,
+    "raw_record_hash:train-val": 0,
+    "raw_record_hash:train-test": 0,
+    "raw_record_hash:val-test": 0
+  },
+  "scope": "selected full inputs and inherited accepted-source metadata; no new complete PCAP re-extraction",
+  "capture_or_host_independence": false
+}

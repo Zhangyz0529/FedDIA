@@ -1,0 +1,14 @@
+{
+  "core": "supplementary_data/session_retraining_20261205_v1/core/code",
+  "fifo_lwf": "supplementary_data/session_retraining_20261205_v1/fifo_lwf/code",
+  "reservoir": "supplementary_data/session_retraining_20261205_v1/reservoir/code",
+  "allocation": "supplementary_data/session_retraining_20261205_v1/allocation/code",
+  "recent_externals": "supplementary_data/session_retraining_20261205_v1/recent_externals/code",
+  "refed_executed_reuse": "supplementary_data/session_retraining_20261205_v1/executed_reuse/optimized/code",
+  "af_small": "supplementary_data/session_retraining_20261205_v1/executed_reuse/af_small/code",
+  "H_fixed": "supplementary_data/submission_consistency_seed43_v1/review_materials/implementations/H",
+  "M4_original": "supplementary_data/submission_consistency_seed43_v1/review_materials/implementations/M4_original",
+  "H_budget": "supplementary_data/v62_C_results_20261208_v1/C03_H_budget/code",
+  "M4_hardware": "supplementary_data/v62_C_results_20261208_v1/C07_M4_hardware/code",
+  "protocolC": "supplementary_data/evidence_bridge_20261121_v1/protocolC/code"
+}

@@ -1,0 +1,4 @@
+run,schedule,policy,validation_F1,actual_duplex_bytes,selected
+CIC_IDS_H_8-8-8_s42,8/8/8,balanced,97.0527,34561094,True
+CIC_IDS_H_12-6-6_s42,12/6/6,front,95.1693,34561252,False
+CIC_IDS_H_6-6-12_s42,6/6/12,back,95.4404,34561202,False

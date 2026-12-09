@@ -1,0 +1,17 @@
+{
+  "id": "execution_equivalence_s42",
+  "dataset": "CIC_IDS",
+  "arm": "ReFed",
+  "seed": 42,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "execution_audit",
+  "config": {
+    "lr": 0.001737670720958496,
+    "pim_lambda": 0.5,
+    "pim_epochs": 3
+  }
+}

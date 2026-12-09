@@ -1,0 +1,28 @@
+--- M4_original/run_method_suite.py
++++ H/run_method_suite.py
+@@ -23,6 +23,7 @@
+ CAP = 37208796
+ COMMON = dict(lr=0.001737670720958496, batch_size=64, local_epochs=3)
+ ARMS = {
++    'H': dict(width=48, freeze=False, replay=True, plain=True, cosine_head=True),
+     'M0': dict(width=48, freeze=False, replay=True),
+     'M1': dict(width=48, freeze=False, replay=False),
+     'M2': dict(width=48, freeze=True, replay=True),
+@@ -63,7 +64,7 @@
+     os.environ.update(TARGET_DATASET=dataset, RUN_MODE='Ours', V4_VARIANT='FULL',
+         V4_STAGE='replay', V4_PRIOR_MODE='none', V4_REPLAY_CAPACITY='240',
+         V4_REPLAY_METHOD='derpp' if arm.get('derpp') else 'er',
+-        V4_COMPONENTS=('' if arm.get('plain') else 'adapter,se,cosface') + (',replay' if arm['replay'] else ''),
++        V4_COMPONENTS=(('cosface' if arm.get('cosine_head') else '') if arm.get('plain') else 'adapter,se,cosface') + (',replay' if arm['replay'] else ''),
+         V4_FREEZE_BACKBONE=str(int(arm['freeze'])), V4_START_TASK='0',
+         V4_INITIAL_CHECKPOINT='', V4_FIXED_UPDATES='0', V4_RECORD_TASK1_CURVE='0',
+         V4_FROZEN_TRAINABLE='adapter_classifier', V4_ROUNDS_PER_TASK=','.join(map(str, schedule)),
+@@ -75,7 +76,7 @@
+     original = v4.build_model
+     def build(args, labels, counts, components, device):
+         if arm.get('plain'):
+-            components = dict(components, adapter=False, se=False, cosface=False)
++            components = dict(components, adapter=False, se=False, cosface=bool(arm.get('cosine_head')))
+         model = original(args, labels, counts, components, device)
+         if arm.get('plain'):
+             import torch

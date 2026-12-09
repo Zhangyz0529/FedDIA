@@ -1,0 +1,17 @@
+{
+  "id": "USTC_ReFed_cfg3_5-5-5_s42",
+  "dataset": "USTC",
+  "arm": "ReFed",
+  "seed": 42,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "parameter_candidate",
+  "config": {
+    "lr": 0.01,
+    "pim_lambda": 0.2,
+    "pim_epochs": 3
+  }
+}

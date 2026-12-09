@@ -1,0 +1,28 @@
+{
+  "available_files": [
+    {
+      "file": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/tex/FedDIA_JISA_main_v63.pdf",
+      "sha256": "82ffa49774917a3df325d85d82959012d8d87341b2da984b631fcd718c1984c9",
+      "bytes": 515660
+    },
+    {
+      "file": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/tex/FedDIA_JISA_main_v63.tex",
+      "sha256": "1eecdac6361b2e000c02eca77a9fd9048434a3dd37a3d89252ebd548b50bc7b7",
+      "bytes": 97892
+    },
+    {
+      "file": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/tex/FedDIA_JISA_supplement_v63.pdf",
+      "sha256": "13a94463f7cfcb55f0e891db1c245ff09e0ee962884529e9f89faa4026cd8a3e",
+      "bytes": 139008
+    },
+    {
+      "file": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/tex/FedDIA_JISA_supplement_v63.tex",
+      "sha256": "08e74e40db729e05263dbeb1cf9a0cd342058cf3e5e941a82e419ff33f3003f7",
+      "bytes": 53678
+    }
+  ],
+  "requested_v64_available": false,
+  "source_figures_present_in_tex_directory": false,
+  "compiled_PDF_reverified": false,
+  "original_manuscript_modified": false
+}

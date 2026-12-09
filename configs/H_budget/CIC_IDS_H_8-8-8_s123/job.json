@@ -1,0 +1,14 @@
+{
+  "id": "CIC_IDS_H_8-8-8_s123",
+  "dataset": "CIC_IDS",
+  "arm": "H",
+  "seed": 123,
+  "schedule": [
+    8,
+    8,
+    8
+  ],
+  "role": "budget_final",
+  "policy": "balanced",
+  "cap_bytes": 37208796
+}

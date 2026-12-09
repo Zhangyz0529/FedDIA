@@ -1,0 +1,91 @@
+{
+  "derpp": {
+    "id": "CIC_IDS_M5_5-5-5_s42_c0",
+    "dataset": "CIC_IDS",
+    "arm": "M5",
+    "seed": 42,
+    "schedule": [
+      5,
+      5,
+      5
+    ],
+    "role": "der_candidate",
+    "alpha": 0.1,
+    "beta": 0.5
+  },
+  "budget": {
+    "M0": {
+      "id": "CIC_IDS_M0_5-5-10_s42",
+      "dataset": "CIC_IDS",
+      "arm": "M0",
+      "seed": 42,
+      "schedule": [
+        5,
+        5,
+        10
+      ],
+      "role": "budget_candidate",
+      "policy": "back",
+      "cap_bytes": 37208796
+    },
+    "M4": {
+      "id": "CIC_IDS_M4_12-6-6_s42",
+      "dataset": "CIC_IDS",
+      "arm": "M4",
+      "seed": 42,
+      "schedule": [
+        12,
+        6,
+        6
+      ],
+      "role": "budget_candidate",
+      "policy": "front",
+      "cap_bytes": 37208796
+    },
+    "M2": {
+      "id": "CIC_IDS_M2_10-10-10_s42",
+      "dataset": "CIC_IDS",
+      "arm": "M2",
+      "seed": 42,
+      "schedule": [
+        10,
+        10,
+        10
+      ],
+      "role": "budget_candidate",
+      "policy": "balanced",
+      "cap_bytes": 37208796
+    },
+    "M6": {
+      "id": "CIC_IDS_M6_2-2-4_s42",
+      "dataset": "CIC_IDS",
+      "arm": "M6",
+      "seed": 42,
+      "schedule": [
+        2,
+        2,
+        4
+      ],
+      "role": "budget_candidate",
+      "policy": "back",
+      "cap_bytes": 37208796
+    },
+    "M5": {
+      "id": "CIC_IDS_M5_5-5-10_s42",
+      "dataset": "CIC_IDS",
+      "arm": "M5",
+      "seed": 42,
+      "schedule": [
+        5,
+        5,
+        10
+      ],
+      "role": "budget_candidate",
+      "policy": "back",
+      "cap_bytes": 37208796,
+      "alpha": 0.1,
+      "beta": 0.5
+    }
+  },
+  "criterion": "maximize final validation task-average macro F1, then fewer actual bytes, then id; seed42 only"
+}

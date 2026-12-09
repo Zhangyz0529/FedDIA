@@ -1,0 +1,20 @@
+--- /home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/session_retraining_20261205_v1/scheduling_history/d7671ab30b814b71e4faef52a32b11d9f2fab805a73e1993ac7caa2dde888761_run_method_suite.py
++++ /home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/v62_C_results_20261208_v1/C07_M4_hardware/code/run_method_suite.py
+@@ -39,7 +39,7 @@
+ 
+ def save(p, x):
+     p = Path(p); p.parent.mkdir(parents=True, exist_ok=True)
+-    tmp = p.with_suffix(p.suffix + '.tmp')
++    tmp = p.with_name(p.name + f'.{os.getpid()}.{threading.get_ident()}.tmp')
+     tmp.write_text(json.dumps(x, indent=2, ensure_ascii=False, allow_nan=False) + '\n')
+     tmp.replace(p)
+ 
+@@ -290,7 +290,7 @@
+             if rc: failures.append(j['id'])
+             save(out/'execution_status.json',dict(status='FAILED' if failures else 'RUNNING_VALIDATION',completed=len(list((out/'runs').glob('*/training_result.json'))),pending=q.qsize(),failures=failures))
+             q.task_done()
+-    ts=[threading.Thread(target=consumer,args=(gpu,)) for gpu in (0,1)]
++    ts=[threading.Thread(target=consumer,args=(gpu,)) for gpu in (0,1,0,1)]
+     for t in ts:t.start()
+     for t in ts:t.join()
+     if failures: raise RuntimeError(str(failures))

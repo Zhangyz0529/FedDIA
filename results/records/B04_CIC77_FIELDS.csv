@@ -1,0 +1,78 @@
+index,field
+0,Flow Duration
+1,Total Fwd Packets
+2,Total Backward Packets
+3,Total Length of Fwd Packets
+4,Total Length of Bwd Packets
+5,Fwd Packet Length Max
+6,Fwd Packet Length Min
+7,Fwd Packet Length Mean
+8,Fwd Packet Length Std
+9,Bwd Packet Length Max
+10,Bwd Packet Length Min
+11,Bwd Packet Length Mean
+12,Bwd Packet Length Std
+13,Flow Bytes/s
+14,Flow Packets/s
+15,Flow IAT Mean
+16,Flow IAT Std
+17,Flow IAT Max
+18,Flow IAT Min
+19,Fwd IAT Total
+20,Fwd IAT Mean
+21,Fwd IAT Std
+22,Fwd IAT Max
+23,Fwd IAT Min
+24,Bwd IAT Total
+25,Bwd IAT Mean
+26,Bwd IAT Std
+27,Bwd IAT Max
+28,Bwd IAT Min
+29,Fwd PSH Flags
+30,Bwd PSH Flags
+31,Fwd URG Flags
+32,Bwd URG Flags
+33,Fwd Header Length
+34,Bwd Header Length
+35,Fwd Packets/s
+36,Bwd Packets/s
+37,Min Packet Length
+38,Max Packet Length
+39,Packet Length Mean
+40,Packet Length Std
+41,Packet Length Variance
+42,FIN Flag Count
+43,SYN Flag Count
+44,RST Flag Count
+45,PSH Flag Count
+46,ACK Flag Count
+47,URG Flag Count
+48,CWE Flag Count
+49,ECE Flag Count
+50,Down/Up Ratio
+51,Average Packet Size
+52,Avg Fwd Segment Size
+53,Avg Bwd Segment Size
+54,Fwd Header Length.1
+55,Fwd Avg Bytes/Bulk
+56,Fwd Avg Packets/Bulk
+57,Fwd Avg Bulk Rate
+58,Bwd Avg Bytes/Bulk
+59,Bwd Avg Packets/Bulk
+60,Bwd Avg Bulk Rate
+61,Subflow Fwd Packets
+62,Subflow Fwd Bytes
+63,Subflow Bwd Packets
+64,Subflow Bwd Bytes
+65,Init_Win_bytes_forward
+66,Init_Win_bytes_backward
+67,act_data_pkt_fwd
+68,min_seg_size_forward
+69,Active Mean
+70,Active Std
+71,Active Max
+72,Active Min
+73,Idle Mean
+74,Idle Std
+75,Idle Max
+76,Idle Min

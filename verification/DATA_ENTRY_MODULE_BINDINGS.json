@@ -1,0 +1,46 @@
+{
+  "stages": [
+    {
+      "status": "PASS",
+      "stage": "cic-extract",
+      "module_imported": "R1_5_session_rebuild_v3/full_rebuild_v4_optimized/run.py",
+      "verified_module_bindings": {
+        "R1_5_session_rebuild_v2/rebuild.py": "R1_5_session_rebuild_v2/rebuild.py",
+        "R1_5_session_rebuild_v3/full_rebuild_v4_optimized/window_index.py": "R1_5_session_rebuild_v3/full_rebuild_v4_optimized/window_index.py"
+      },
+      "raw_reconstruction_executed": false
+    },
+    {
+      "status": "PASS",
+      "stage": "cic-partitions",
+      "module_imported": "R1_5_session_rebuild_v3/full_rebuild/prepare_partitions.py",
+      "verified_module_bindings": {
+        "R1_5_session_rebuild_v3/full_rebuild/run.py": "R1_5_session_rebuild_v3/full_rebuild/run.py",
+        "R1_5_session_rebuild_v2/rebuild.py": "R1_5_session_rebuild_v2/rebuild.py"
+      },
+      "raw_reconstruction_executed": false
+    },
+    {
+      "status": "PASS",
+      "stage": "cic-role-partitions",
+      "module_imported": "R1_5_task_role_partitions_v1/prepare.py",
+      "verified_module_bindings": {
+        "R1_5_task_role_partitions_v1/common.py": "R1_5_task_role_partitions_v1/common.py"
+      },
+      "raw_reconstruction_executed": false
+    },
+    {
+      "status": "PASS",
+      "stage": "ustc-extract",
+      "module_imported": "R1_5_ustc_boundary_rebuild_v2/packet_rebuild.py",
+      "verified_module_bindings": {
+        "R1_5_session_rebuild_v2/rebuild.py": "R1_5_session_rebuild_v2/rebuild.py"
+      },
+      "raw_reconstruction_executed": false
+    }
+  ],
+  "dpkt_available": true,
+  "raw_reconstruction_executed": false,
+  "training_executed": false,
+  "wrong_preloaded_run_module_rejected": true
+}

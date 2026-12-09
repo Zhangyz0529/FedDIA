@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "CIC_IDS",
+    "samples": 22366,
+    "semantic_identity": "PASS",
+    "sample_manifest_identical": true,
+    "byte_identical": false,
+    "regenerated_byte_sha256": "3e09e1c62cabe9c6e444603580ba69719c7c3c11ec51ae10de120720ac4c9459",
+    "semantic_sha256": "9320771668bc6b4b60bee21044957da6151a4239835a58ffa7e3990eaed8367a",
+    "raw_reextraction_performed": false
+  },
+  {
+    "dataset": "USTC",
+    "samples": 22319,
+    "semantic_identity": "PASS",
+    "sample_manifest_identical": true,
+    "byte_identical": false,
+    "regenerated_byte_sha256": "80184c30c366548cff4d074835ccc2db20c5d9590dbbdb6953611caa2d72f2b3",
+    "semantic_sha256": "477681809221d722e22b9ebad536aa989e02d1888214a15aa2137652dbd6f330",
+    "raw_reextraction_performed": false
+  }
+]

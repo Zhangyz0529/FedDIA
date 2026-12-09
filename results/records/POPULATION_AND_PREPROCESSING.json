@@ -1,0 +1,52 @@
+[
+  {
+    "dataset": "CIC_IDS",
+    "samples": 22366,
+    "raw_pair_content_hashes_verified": 22366,
+    "processed_input_label_correspondence": true,
+    "scaler_fit_records": 5224,
+    "scaler_mean_variance_recomputed": true,
+    "intersections": {
+      "session_id:train-val": 0,
+      "session_id:train-test": 0,
+      "session_id:val-test": 0,
+      "source_group_id:train-val": 0,
+      "source_group_id:train-test": 0,
+      "source_group_id:val-test": 0,
+      "split_group_id:train-val": 0,
+      "split_group_id:train-test": 0,
+      "split_group_id:val-test": 0,
+      "content_hash:train-val": 0,
+      "content_hash:train-test": 0,
+      "content_hash:val-test": 0,
+      "raw_record_hash:train-val": 0,
+      "raw_record_hash:train-test": 0,
+      "raw_record_hash:val-test": 0
+    }
+  },
+  {
+    "dataset": "USTC",
+    "samples": 22319,
+    "raw_pair_content_hashes_verified": 22319,
+    "processed_input_label_correspondence": true,
+    "scaler_fit_records": 5203,
+    "scaler_mean_variance_recomputed": true,
+    "intersections": {
+      "session_id:train-val": 0,
+      "session_id:train-test": 0,
+      "session_id:val-test": 0,
+      "source_group_id:train-val": 0,
+      "source_group_id:train-test": 0,
+      "source_group_id:val-test": 0,
+      "split_group_id:train-val": 0,
+      "split_group_id:train-test": 0,
+      "split_group_id:val-test": 0,
+      "content_hash:train-val": 0,
+      "content_hash:train-test": 0,
+      "content_hash:val-test": 0,
+      "raw_record_hash:train-val": 0,
+      "raw_record_hash:train-test": 0,
+      "raw_record_hash:val-test": 0
+    }
+  }
+]

@@ -1,0 +1,11 @@
+--- executed_1845f6127a64767b571ce1b667574c216ae9cfd4a7a13535d237fe1d6848e550
++++ snapshots/recent_externals/run_recent_external.py
+@@ -300,7 +300,7 @@
+    while fixed_cost+perround*sum(k*n for k in template)<=CAP:best=[k*n for k in template];n+=1
+    if best is not None:schedules.append((name,best))
+   if not schedules:
+-   infeasible.append(dict(arm=arm,reason='necessary full auxiliary-model traffic exceeds cap even at one round per task',**budgetcost[-1]));continue
++   infeasible.append(dict(budgetcost[-1],reason='necessary full auxiliary-model traffic exceeds cap even at one round per task'));continue
+   # If only 1/1/1 fits, it is the sole feasible schedule; do not invent others.
+   unique={tuple(schedule):name for name,schedule in schedules}
+   if len(unique)<3:

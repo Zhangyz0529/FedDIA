@@ -1,0 +1,14 @@
+{
+  "id": "CIC_IDS_M2_10-10-10_s123",
+  "dataset": "CIC_IDS",
+  "arm": "M2",
+  "seed": 123,
+  "schedule": [
+    10,
+    10,
+    10
+  ],
+  "role": "budget_final",
+  "policy": "balanced",
+  "cap_bytes": 37208796
+}

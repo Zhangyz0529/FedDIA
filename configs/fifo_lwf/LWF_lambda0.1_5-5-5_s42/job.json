@@ -1,0 +1,13 @@
+{
+  "id": "LWF_lambda0.1_5-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "LWF",
+  "seed": 42,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "lambda_candidate",
+  "kd_lambda": 0.1
+}

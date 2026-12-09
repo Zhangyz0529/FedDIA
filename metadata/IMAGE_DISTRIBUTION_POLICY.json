@@ -1,0 +1,7 @@
+{
+  "distributed_rendered_images": false,
+  "removed_duplicates": 0,
+  "regenerate_using": "scripts/plot/replot_recorded.py",
+  "recorded_figure_cohort": "2026-12-06",
+  "v65_final_binding": false
+}

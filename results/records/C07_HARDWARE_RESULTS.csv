@@ -1,0 +1,3 @@
+seed,H_gpu,new_M4_gpu,H_F1,new_M4_F1,original_M4_F1,H_minus_new_M4_pp,H_minus_original_M4_pp,claim
+43,Quadro P5000,Quadro P5000,92.68882874720936,79.87163170103037,89.52744637024807,12.81719704617899,3.161382376961285,same model; historical H physical UUID unavailable
+123,Quadro RTX 6000,Quadro RTX 6000,92.74425767921448,92.85198066629748,91.31716752707224,-0.10772298708299388,1.4270901521422417,same model; historical H physical UUID unavailable

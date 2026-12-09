@@ -1,0 +1,18 @@
+{
+  "id": "CIC_IDS_FedCLASS_cfg2_5-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "FedCLASS",
+  "seed": 42,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "parameter_candidate",
+  "config": {
+    "lr": 0.001737670720958496,
+    "alpha": 10.0,
+    "T_old": 5.0,
+    "T_new": 3.0
+  }
+}

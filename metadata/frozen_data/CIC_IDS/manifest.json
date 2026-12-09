@@ -1,0 +1,22 @@
+{
+  "dataset": "CIC_IDS",
+  "status": "READY_SESSION_GROUP_ISOLATED_NEW_PROTOCOL",
+  "data_path": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/session_retraining_20261205_v1/data/CIC_IDS/dataset.pkl",
+  "data_sha256": "4eff543c1f8f2da76198662042522f686149978fdf0397388b31b91eb8303b6b",
+  "taxonomy": [
+    "BENIGN",
+    "DDoS",
+    "DoS",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator"
+  ],
+  "normal_label": "BENIGN",
+  "source_root": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/R1_5_task_role_partitions_v1/partitions/CIC_IDS",
+  "source_gate_sha256": "3acccad66f3e2f779ee9587b373ae6efb0257986c5c0eee5cf8f907fcae3e7a2",
+  "session_disjoint": true,
+  "flow_alignment_validated": "accepted-source correspondence; see source policy, not full application-session certification",
+  "samples": 22366,
+  "sample_manifest_sha256": "ac5af47ca151524a91a2e3bc90e3e2fcf8eca1783b6e098c50230c9e2098f384",
+  "development_status": "NOT_CERTIFIED_UNTOUCHED; new group-isolated reconstruction from previously studied datasets"
+}

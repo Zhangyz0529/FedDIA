@@ -1,0 +1,16 @@
+{
+  "id": "CIC_IDS_M5_10-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "M5",
+  "seed": 42,
+  "schedule": [
+    10,
+    5,
+    5
+  ],
+  "role": "budget_candidate",
+  "policy": "front",
+  "cap_bytes": 37208796,
+  "alpha": 0.1,
+  "beta": 0.5
+}

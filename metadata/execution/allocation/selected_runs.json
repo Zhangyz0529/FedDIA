@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CIC_IDS_M0_9-5-5_s42",
+    "dataset": "CIC_IDS",
+    "arm": "M0",
+    "seed": 42,
+    "schedule": [
+      9,
+      5,
+      5
+    ],
+    "role": "allocation"
+  },
+  {
+    "id": "CIC_IDS_M0_9-5-5_s43",
+    "dataset": "CIC_IDS",
+    "arm": "M0",
+    "seed": 43,
+    "schedule": [
+      9,
+      5,
+      5
+    ],
+    "role": "allocation"
+  },
+  {
+    "id": "CIC_IDS_M0_9-5-5_s123",
+    "dataset": "CIC_IDS",
+    "arm": "M0",
+    "seed": 123,
+    "schedule": [
+      9,
+      5,
+      5
+    ],
+    "role": "allocation"
+  },
+  {
+    "id": "CIC_IDS_M0_5-7-7_s42",
+    "dataset": "CIC_IDS",
+    "arm": "M0",
+    "seed": 42,
+    "schedule": [
+      5,
+      7,
+      7
+    ],
+    "role": "allocation"
+  },
+  {
+    "id": "CIC_IDS_M0_5-7-7_s43",
+    "dataset": "CIC_IDS",
+    "arm": "M0",
+    "seed": 43,
+    "schedule": [
+      5,
+      7,
+      7
+    ],
+    "role": "allocation"
+  },
+  {
+    "id": "CIC_IDS_M0_5-7-7_s123",
+    "dataset": "CIC_IDS",
+    "arm": "M0",
+    "seed": 123,
+    "schedule": [
+      5,
+      7,
+      7
+    ],
+    "role": "allocation"
+  }
+]

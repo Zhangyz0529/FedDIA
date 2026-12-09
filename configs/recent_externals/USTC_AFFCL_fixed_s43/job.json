@@ -1,0 +1,25 @@
+{
+  "id": "USTC_AFFCL_fixed_s43",
+  "dataset": "USTC",
+  "arm": "AFFCL",
+  "seed": 43,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "fixed",
+  "config": {
+    "lr": 0.001,
+    "flow_lr": 0.001,
+    "flow_weight": 0.1,
+    "flow_hidden": 512,
+    "flow_layers": 4,
+    "flow_history_weight": 0.4,
+    "feature_kd": 0.1,
+    "output_kd": 0.1,
+    "teacher_last": 1.0,
+    "teacher_global": 1.0,
+    "explore_theta": 0.2
+  }
+}

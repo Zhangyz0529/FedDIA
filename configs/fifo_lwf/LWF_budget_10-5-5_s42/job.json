@@ -1,0 +1,14 @@
+{
+  "id": "LWF_budget_10-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "LWF",
+  "seed": 42,
+  "schedule": [
+    10,
+    5,
+    5
+  ],
+  "role": "budget_candidate",
+  "kd_lambda": 0.1,
+  "cap_bytes": 37208796
+}

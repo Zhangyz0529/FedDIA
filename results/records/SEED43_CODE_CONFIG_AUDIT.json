@@ -1,0 +1,223 @@
+{
+  "function_AST_equal": {
+    "environment": true,
+    "model_setup": true,
+    "worker": true,
+    "evaluate": true
+  },
+  "helper_modules": [
+    {
+      "module": "run_federated_cl_v4.py",
+      "original_available_snapshot_sha256": "70d908763df9cf873a528e465d5d8c58118ce20d4ef87bac2906cc526f7a43a3",
+      "new_snapshot_sha256": "70d908763df9cf873a528e465d5d8c58118ce20d4ef87bac2906cc526f7a43a3",
+      "same": true
+    },
+    {
+      "module": "review_repair_experiments.py",
+      "original_available_snapshot_sha256": "b9ec9fb5e9dc22c41fcdb8a653ce0d19a22769146c76ab69e7fa45011d9a8bbc",
+      "new_snapshot_sha256": "b9ec9fb5e9dc22c41fcdb8a653ce0d19a22769146c76ab69e7fa45011d9a8bbc",
+      "same": true
+    },
+    {
+      "module": "fcl_models_v4.py",
+      "original_available_snapshot_sha256": "fa7f0ec07e00f9b92a11e38b16da70db79ff8538a45cc97024a727f1bd570cbe",
+      "new_snapshot_sha256": "fa7f0ec07e00f9b92a11e38b16da70db79ff8538a45cc97024a727f1bd570cbe",
+      "same": true
+    },
+    {
+      "module": "fcl_data_utils.py",
+      "original_available_snapshot_sha256": "371e9c34c60d99498eccbd0f4375c7c5345f8ca1ffb0270077fedea7618a96ad",
+      "new_snapshot_sha256": "371e9c34c60d99498eccbd0f4375c7c5345f8ca1ffb0270077fedea7618a96ad",
+      "same": true
+    },
+    {
+      "module": "fcl_protocol.py",
+      "original_available_snapshot_sha256": "64c6ef3a611db5fdebbd9fe2b56134f54d2274cf796d10d1cb52e6e7dc6f40d6",
+      "new_snapshot_sha256": "64c6ef3a611db5fdebbd9fe2b56134f54d2274cf796d10d1cb52e6e7dc6f40d6",
+      "same": true
+    },
+    {
+      "module": "config.py",
+      "original_available_snapshot_sha256": "82f890a46e011dbb06e4ce546d7200f700a81f3398b59cf4869fdc602a5a761c",
+      "new_snapshot_sha256": "82f890a46e011dbb06e4ce546d7200f700a81f3398b59cf4869fdc602a5a761c",
+      "same": true
+    }
+  ],
+  "config_comparison": [
+    {
+      "field": "data_sha256",
+      "old": "4eff543c1f8f2da76198662042522f686149978fdf0397388b31b91eb8303b6b",
+      "new": "4eff543c1f8f2da76198662042522f686149978fdf0397388b31b91eb8303b6b",
+      "equal": true
+    },
+    {
+      "field": "parameter_count",
+      "old": 58902,
+      "new": 58902,
+      "equal": true
+    },
+    {
+      "field": "components",
+      "old": {
+        "adapter": false,
+        "se": false,
+        "cosface": false,
+        "replay": true,
+        "dp": false
+      },
+      "new": {
+        "adapter": false,
+        "se": false,
+        "cosface": false,
+        "replay": true,
+        "dp": false
+      },
+      "equal": true
+    },
+    {
+      "field": "label_map",
+      "old": {
+        "BENIGN": 0,
+        "DDoS": 1,
+        "DoS": 2,
+        "FTP-Patator": 3,
+        "PortScan": 4,
+        "SSH-Patator": 5
+      },
+      "new": {
+        "BENIGN": 0,
+        "DDoS": 1,
+        "DoS": 2,
+        "FTP-Patator": 3,
+        "PortScan": 4,
+        "SSH-Patator": 5
+      },
+      "equal": true
+    },
+    {
+      "field": "prior_mode",
+      "old": "none",
+      "new": "none",
+      "equal": true
+    },
+    {
+      "field": "freeze_backbone",
+      "old": false,
+      "new": false,
+      "equal": true
+    },
+    {
+      "field": "start_task",
+      "old": 0,
+      "new": 0,
+      "equal": true
+    },
+    {
+      "field": "initial_checkpoint",
+      "old": null,
+      "new": null,
+      "equal": true
+    },
+    {
+      "field": "replay_method",
+      "old": "er",
+      "new": "er",
+      "equal": true
+    },
+    {
+      "field": "rounds_schedule",
+      "old": [
+        5,
+        5,
+        5
+      ],
+      "new": [
+        5,
+        5,
+        5
+      ],
+      "equal": true
+    },
+    {
+      "field": "hidden_dim",
+      "old": 48,
+      "new": 48,
+      "equal": true
+    },
+    {
+      "field": "fixed_updates",
+      "old": 0,
+      "new": 0,
+      "equal": true
+    },
+    {
+      "field": "frozen_trainable",
+      "old": "adapter_classifier",
+      "new": "adapter_classifier",
+      "equal": true
+    }
+  ],
+  "old_runner_sha256": "d7671ab30b814b71e4faef52a32b11d9f2fab805a73e1993ac7caa2dde888761",
+  "rerun_runner_sha256": "44ffc0a7e6fb0b0a8a377f1ed7b13bf2dc3bf79d1a9039c8fe82644a8eee5775",
+  "runner_diff_scope": "save temporary filename and batch() scheduler only; worker invoked directly in both",
+  "historical_per_run_driver_cudnn_tf32_environment_complete": false,
+  "old_GPU": "Quadro RTX 6000",
+  "rerun_GPU": "Quadro P5000",
+  "cuda_deterministic_setting": "cudnn.deterministic=True, benchmark=False; cross-device equality not guaranteed; TF32/CUBLAS settings not explicitly recorded",
+  "buffer_checks": [
+    {
+      "file": "task1_client0.pth",
+      "old_content_sha256": "8ea01f9d72fb8b3cf086a68b87673c9cb2a32618a2856302c2da5f59801e0e6d",
+      "new_content_sha256": "8ea01f9d72fb8b3cf086a68b87673c9cb2a32618a2856302c2da5f59801e0e6d",
+      "same": true
+    },
+    {
+      "file": "task1_client1.pth",
+      "old_content_sha256": "5b91e329e1a4ac2f44c1d6388bf19a230eb0085ee6a4cf251ba512ca62f41f1b",
+      "new_content_sha256": "5b91e329e1a4ac2f44c1d6388bf19a230eb0085ee6a4cf251ba512ca62f41f1b",
+      "same": true
+    },
+    {
+      "file": "task1_client2.pth",
+      "old_content_sha256": "3ae133b3840774f5b789209679b96a840e8e4b553befedd9e42e361d52fc73a9",
+      "new_content_sha256": "3ae133b3840774f5b789209679b96a840e8e4b553befedd9e42e361d52fc73a9",
+      "same": true
+    },
+    {
+      "file": "task2_client0.pth",
+      "old_content_sha256": "d63dca1c9989a8505c69bf79b4325e912f9269ea3bc959b57e87d99a9f135284",
+      "new_content_sha256": "d63dca1c9989a8505c69bf79b4325e912f9269ea3bc959b57e87d99a9f135284",
+      "same": true
+    },
+    {
+      "file": "task2_client1.pth",
+      "old_content_sha256": "f52774e5a36f5a0b0322b259710846df629038ccce9350aa34eeb253843df681",
+      "new_content_sha256": "f52774e5a36f5a0b0322b259710846df629038ccce9350aa34eeb253843df681",
+      "same": true
+    },
+    {
+      "file": "task2_client2.pth",
+      "old_content_sha256": "ebc88b13f5a380f2ca9e0b88026681a95f3f6a99df3513272954be28b7528c06",
+      "new_content_sha256": "ebc88b13f5a380f2ca9e0b88026681a95f3f6a99df3513272954be28b7528c06",
+      "same": true
+    },
+    {
+      "file": "task3_client0.pth",
+      "old_content_sha256": "2b61e05f8f6b48f645788dd2187f3202c7a6147a4f73113455b2e0e57f31d01b",
+      "new_content_sha256": "2b61e05f8f6b48f645788dd2187f3202c7a6147a4f73113455b2e0e57f31d01b",
+      "same": true
+    },
+    {
+      "file": "task3_client1.pth",
+      "old_content_sha256": "501b7d244d84eb98e9726d1a22e1c2e14a7bd1f7b9c8b65487c439b34179ea1a",
+      "new_content_sha256": "501b7d244d84eb98e9726d1a22e1c2e14a7bd1f7b9c8b65487c439b34179ea1a",
+      "same": true
+    },
+    {
+      "file": "task3_client2.pth",
+      "old_content_sha256": "b5b088d6be747317a8d3741a05fbd080d2073b8d84644b199147dfc39d273f2c",
+      "new_content_sha256": "b5b088d6be747317a8d3741a05fbd080d2073b8d84644b199147dfc39d273f2c",
+      "same": true
+    }
+  ]
+}

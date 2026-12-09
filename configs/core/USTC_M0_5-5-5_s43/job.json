@@ -1,0 +1,12 @@
+{
+  "id": "USTC_M0_5-5-5_s43",
+  "dataset": "USTC",
+  "arm": "M0",
+  "seed": 43,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "cross_dataset"
+}

@@ -1,0 +1,19 @@
+namespace,selection,winner,candidates,status
+core,DER++,CIC_IDS_M5_5-5-5_s42_c0,4,PASS
+core,budget M0,CIC_IDS_M0_5-5-10_s42,3,PASS
+core,budget M4,CIC_IDS_M4_12-6-6_s42,3,PASS
+core,budget M2,CIC_IDS_M2_10-10-10_s42,3,PASS
+core,budget M6,CIC_IDS_M6_2-2-4_s42,3,PASS
+core,budget M5,CIC_IDS_M5_5-5-10_s42,3,PASS
+fifo_lwf,LWF lambda,LWF_lambda0.1_5-5-5_s42,3,PASS
+fifo_lwf,LWF budget,LWF_budget_5-5-10_s42,3,PASS
+recent_externals,parameters CIC_IDS_FedCLASS,CIC_IDS_FedCLASS_cfg3_5-5-5_s42,6,PASS
+recent_externals,parameters CIC_IDS_ReFed,CIC_IDS_ReFed_cfg1_5-5-5_s42,6,PASS
+recent_externals,parameters CIC_IDS_AFFCL,CIC_IDS_AFFCL_cfg1_5-5-5_s42,3,PASS
+recent_externals,parameters USTC_FedCLASS,USTC_FedCLASS_cfg3_5-5-5_s42,6,PASS
+recent_externals,parameters USTC_ReFed,USTC_ReFed_cfg0_5-5-5_s42,6,PASS
+recent_externals,parameters USTC_AFFCL,USTC_AFFCL_cfg1_5-5-5_s42,3,PASS
+recent_externals,budget FedCLASS,CIC_IDS_FedCLASS_budget_5-5-10_s42,3,PASS
+recent_externals,budget ReFed,CIC_IDS_ReFed_budget_10-5-5_s42,3,PASS
+executed_reuse/optimized,budget schedule,candidate_6-6-10_s42,3,PASS
+executed_reuse/af_small,resource-only width,16,6,PASS

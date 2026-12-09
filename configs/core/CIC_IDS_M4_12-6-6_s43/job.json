@@ -1,0 +1,14 @@
+{
+  "id": "CIC_IDS_M4_12-6-6_s43",
+  "dataset": "CIC_IDS",
+  "arm": "M4",
+  "seed": 43,
+  "schedule": [
+    12,
+    6,
+    6
+  ],
+  "role": "budget_final",
+  "policy": "front",
+  "cap_bytes": 37208796
+}

@@ -1,0 +1,14 @@
+{
+  "id": "CIC_IDS_M4_5-5-5_s123_RTX6000",
+  "dataset": "CIC_IDS",
+  "arm": "M4",
+  "seed": 123,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "same_model_hardware_check",
+  "gpu_index": 0,
+  "expected_gpu_name": "Quadro RTX 6000"
+}

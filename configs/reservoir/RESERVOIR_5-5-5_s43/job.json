@@ -1,0 +1,12 @@
+{
+  "id": "RESERVOIR_5-5-5_s43",
+  "dataset": "CIC_IDS",
+  "arm": "RESERVOIR",
+  "seed": 43,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "reservoir"
+}

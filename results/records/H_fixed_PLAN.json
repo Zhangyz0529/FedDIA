@@ -1,0 +1,59 @@
+{
+  "jobs": [
+    {
+      "id": "CIC_IDS_H_5-5-5_s42",
+      "dataset": "CIC_IDS",
+      "arm": "H",
+      "seed": 42,
+      "schedule": [
+        5,
+        5,
+        5
+      ],
+      "role": "fixed_head_control"
+    },
+    {
+      "id": "CIC_IDS_H_5-5-5_s43",
+      "dataset": "CIC_IDS",
+      "arm": "H",
+      "seed": 43,
+      "schedule": [
+        5,
+        5,
+        5
+      ],
+      "role": "fixed_head_control"
+    },
+    {
+      "id": "CIC_IDS_H_5-5-5_s123",
+      "dataset": "CIC_IDS",
+      "arm": "H",
+      "seed": 123,
+      "schedule": [
+        5,
+        5,
+        5
+      ],
+      "role": "fixed_head_control"
+    }
+  ],
+  "data_sha256": "4eff543c1f8f2da76198662042522f686149978fdf0397388b31b91eb8303b6b",
+  "common": {
+    "lr": 0.001737670720958496,
+    "batch_size": 64,
+    "local_epochs": 3,
+    "buffer_capacity": 240,
+    "replay_weight": 0.5
+  },
+  "change": "M4 encoders+identity fusion_norm; no gate/adapter; M0 cosine head normalization, scale16, train margin0.2; no inference margin",
+  "test_selection": "none; all three predeclared seeds retained",
+  "reference_root": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/session_retraining_20261205_v1/core",
+  "gpu_assignments": [
+    0,
+    1,
+    0
+  ],
+  "base_runner_sha256": "44ffc0a7e6fb0b0a8a377f1ed7b13bf2dc3bf79d1a9039c8fe82644a8eee5775",
+  "margin_zero_control": false,
+  "component_ablations": false
+}

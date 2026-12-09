@@ -1,0 +1,12 @@
+{
+  "id": "CIC_IDS_M2_5-5-5_s43",
+  "dataset": "CIC_IDS",
+  "arm": "M2",
+  "seed": 43,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "fixed"
+}

@@ -1,0 +1,16 @@
+# Recorded main environment, not a complete historical CUDA/driver record.
+# Python 3.9.25; PyTorch wheel CUDA suffix cu121.
+torch==2.1.2
+numpy==1.26.4
+scikit-learn==1.2.2
+# Plot/preprocessing dependencies below have no historical version claim here.
+pandas
+matplotlib
+Pillow
+scipy
+scapy
+nflows
+
+# Source packet decoding and frozen preprocessing artifacts
+dpkt
+joblib

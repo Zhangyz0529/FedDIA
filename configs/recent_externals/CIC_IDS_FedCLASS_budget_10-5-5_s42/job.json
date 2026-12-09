@@ -1,0 +1,19 @@
+{
+  "id": "CIC_IDS_FedCLASS_budget_10-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "FedCLASS",
+  "seed": 42,
+  "schedule": [
+    10,
+    5,
+    5
+  ],
+  "role": "budget_candidate",
+  "config": {
+    "lr": 0.01,
+    "alpha": 1.0,
+    "T_old": 5.0,
+    "T_new": 3.0
+  },
+  "policy": "front"
+}

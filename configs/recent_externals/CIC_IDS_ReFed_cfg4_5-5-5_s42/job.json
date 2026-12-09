@@ -1,0 +1,17 @@
+{
+  "id": "CIC_IDS_ReFed_cfg4_5-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "ReFed",
+  "seed": 42,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "parameter_candidate",
+  "config": {
+    "lr": 0.01,
+    "pim_lambda": 0.5,
+    "pim_epochs": 3
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "python_files": 704,
+  "syntax_errors": [],
+  "summary_recomputation": "PASS",
+  "synthetic_cpu_update_replay_aggregation": "PASS",
+  "H_M4_cli_help": "PASS",
+  "new_formal_training": false,
+  "remote_publication": false,
+  "v65_final_binding": false,
+  "recorded_plot_regeneration": "PASS",
+  "regenerated_figures": 11,
+  "regenerated_statistic_series": 123,
+  "visual_review_of_regenerated_png": false,
+  "json_files": 212,
+  "JSON_parse": "PASS",
+  "formal_runner_hash_matches": 93,
+  "portable_data_import_stages": [
+    "cic-extract",
+    "cic-partitions",
+    "cic-role-partitions",
+    "ustc-extract"
+  ],
+  "frozen_partition_export_roundtrip": "PASS_CIC_AND_USTC",
+  "full_raw_data_reextraction": false,
+  "project_license_confirmed": false,
+  "rendered_images_distributed": false,
+  "data_entry_module_identity_checks": "PASS_4_STAGES",
+  "wrong_preloaded_run_module_rejected": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "CIC_IDS_M0_9-5-5_s42",
+  "dataset": "CIC_IDS",
+  "arm": "M0",
+  "seed": 42,
+  "schedule": [
+    9,
+    5,
+    5
+  ],
+  "role": "allocation"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "LWF_fixed_s43",
+  "dataset": "CIC_IDS",
+  "arm": "LWF",
+  "seed": 43,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "external_fixed",
+  "kd_lambda": 0.1
+}

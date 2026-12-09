@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "figures": [
+    "fig01_framework",
+    "fig02_fixed_schedule",
+    "fig03_common_cap",
+    "fig04_external_fixed",
+    "fig05_af_resource",
+    "fig06_update_replay",
+    "fig07_buffer_coverage",
+    "fig08_old_attack_recall",
+    "fig09_allocation",
+    "fig10_protocolC_schedules",
+    "fig11_protocolC_populations"
+  ],
+  "n_figures": 11,
+  "sample_sd_ddof": 1,
+  "plotted_series_checks": 123,
+  "inputs": [
+    {
+      "path": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/public_code_preparation_20261209/FedDIA-code/results/tables/main_per_seed.csv",
+      "sha256": "eaa7673e7f5a8e189ba8bc11faf43693f734c39657ca39514d5127539abfe0fa"
+    },
+    {
+      "path": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/public_code_preparation_20261209/FedDIA-code/results/tables/fixed_task_trajectories.csv",
+      "sha256": "8dc3855f73559e1a811ab5f9cba993d45c7a1f5e7839f028f8cf64d27fe450b5"
+    },
+    {
+      "path": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/public_code_preparation_20261209/FedDIA-code/results/tables/buffer_class_counts.csv",
+      "sha256": "6bc24b394e0305a969e2c7c6c5484d3d7bc5fc36b79932bcfb09d649da6a052c"
+    },
+    {
+      "path": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/public_code_preparation_20261209/FedDIA-code/results/tables/old_task_attack_recall.csv",
+      "sha256": "6a6cdfc6a500b22fb5baadcf0d270bdd372c13088ce4745d0ce2a9552b23d05d"
+    },
+    {
+      "path": "/tmp/feddia_code_plotcheck_20261209/input_contract/supplementary_data/publication_figures_20261115_v3/data/fig3_per_seed.csv",
+      "sha256": "775d6e75e30f54dfc813d67b7f20826d9e3bc209e6ba0b70e1cccc0732d24a97"
+    },
+    {
+      "path": "/tmp/feddia_code_plotcheck_20261209/input_contract/supplementary_data/evidence_bridge_20261121_v1/protocolC/domain_per_seed.csv",
+      "sha256": "7c6e58d841c46a2a7826f241d79a43840ce130b8a2be3a498ce59e8254d19bec"
+    }
+  ],
+  "new_training": false,
+  "manuscript_modified": false,
+  "v59_compiled_binding_verified": false,
+  "coordinate_jitter_for_communication": false,
+  "remark": "Programmatic output checks plus PNG visual review; not a compiled manuscript PDF review."
+}

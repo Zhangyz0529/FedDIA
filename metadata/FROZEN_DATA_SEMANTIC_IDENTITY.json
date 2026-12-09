@@ -1,0 +1,10 @@
+{
+  "CIC_IDS": {
+    "semantic_sha256": "9320771668bc6b4b60bee21044957da6151a4239835a58ffa7e3990eaed8367a",
+    "samples": 22366
+  },
+  "USTC": {
+    "semantic_sha256": "477681809221d722e22b9ebad536aa989e02d1888214a15aa2137652dbd6f330",
+    "samples": 22319
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "dataset": "USTC",
+  "status": "READY_SESSION_GROUP_ISOLATED_NEW_PROTOCOL",
+  "data_path": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/Paper4_FCL/supplementary_data/session_retraining_20261205_v1/data/USTC/dataset.pkl",
+  "data_sha256": "6d8f05ba907a0bb1b9d3a961d032a4654debff633b89268653fe87a9183a280f",
+  "taxonomy": [
+    "Benign",
+    "Htbot",
+    "Miuref",
+    "Neris",
+    "Virut"
+  ],
+  "normal_label": "Benign",
+  "source_root": "/home/zzu/zyz_workspace/TNSM/datasets/V_second_DSTA/R1_5_ustc_boundary_rebuild_v2/partitions/USTC",
+  "source_gate_sha256": "9a2875d452afb65fffdbd7e768477d4192266cc90bcaf75473661d6460e6e6de",
+  "session_disjoint": true,
+  "flow_alignment_validated": "accepted-source correspondence; see source policy, not full application-session certification",
+  "samples": 22319,
+  "sample_manifest_sha256": "c079d9a908f92ed41990bef6f619821b12c01f70102366cd9fced5af585941fb",
+  "development_status": "NOT_CERTIFIED_UNTOUCHED; new group-isolated reconstruction from previously studied datasets"
+}

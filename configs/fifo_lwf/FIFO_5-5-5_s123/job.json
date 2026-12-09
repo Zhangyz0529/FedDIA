@@ -1,0 +1,12 @@
+{
+  "id": "FIFO_5-5-5_s123",
+  "dataset": "CIC_IDS",
+  "arm": "FIFO",
+  "seed": 123,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "fifo"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "NO_CONFIG_OR_WORKER_IMPLEMENTATION_ERROR_FOUND_IN_AVAILABLE_RECORDS_ROOT_CAUSE_NOT_PROVEN",
+  "original_pooled_F1": 89.52744637024807,
+  "rerun_pooled_F1": 79.87163170103037,
+  "difference_pp": -9.655814669217705,
+  "same_batch_and_exposure": true,
+  "first_round_first_client_CE_delta": 6.645733935384257e-09,
+  "first_observed_divergence": "first archived client-call average loss differs at about1e-8; this is a call-average, not first-step tensor trace",
+  "interpretation": "gradually diverging numerical optimization trajectories are consistent with available logs; not a causal identification of GPU model",
+  "no_result_replacement": true,
+  "no_training_executed": true
+}

@@ -1,0 +1,18 @@
+{
+  "id": "CIC_IDS_ReFed_budget_7-7-7_s42",
+  "dataset": "CIC_IDS",
+  "arm": "ReFed",
+  "seed": 42,
+  "schedule": [
+    7,
+    7,
+    7
+  ],
+  "role": "budget_candidate",
+  "config": {
+    "lr": 0.001737670720958496,
+    "pim_lambda": 0.5,
+    "pim_epochs": 3
+  },
+  "policy": "balanced"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "CIC_IDS_M5_5-5-5_s42_c0",
+  "dataset": "CIC_IDS",
+  "arm": "M5",
+  "seed": 42,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "der_candidate",
+  "alpha": 0.1,
+  "beta": 0.5
+}

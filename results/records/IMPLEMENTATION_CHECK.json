@@ -1,0 +1,1 @@
+{"status": "PASS", "train_target_logit_shift": 3.2, "inference_margin": false, "parameter_count": 58896, "components": {"adapter": false, "se": false, "cosface": true, "replay": true, "dp": false}}

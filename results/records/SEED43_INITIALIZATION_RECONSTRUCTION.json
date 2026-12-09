@@ -1,0 +1,29 @@
+{
+  "declared_initialization_reconstructs_same": true,
+  "historical_actual_initial_state_saved": false,
+  "scope": "CPU reconstruction now from declared code/seed; not a proof of historical realized step-zero tensor equality",
+  "runs": [
+    {
+      "run": "original",
+      "reconstructed_initial_state_sha256": "fa006c3700490aba0afc91094cc844bdc3386dd61e21cbc03acf9611497f7da1",
+      "parameter_count": 58902,
+      "common": {
+        "lr": 0.001737670720958496,
+        "batch_size": 64,
+        "local_epochs": 3
+      },
+      "torch_version": "2.1.2+cu121"
+    },
+    {
+      "run": "rerun",
+      "reconstructed_initial_state_sha256": "fa006c3700490aba0afc91094cc844bdc3386dd61e21cbc03acf9611497f7da1",
+      "parameter_count": 58902,
+      "common": {
+        "lr": 0.001737670720958496,
+        "batch_size": 64,
+        "local_epochs": 3
+      },
+      "torch_version": "2.1.2+cu121"
+    }
+  ]
+}

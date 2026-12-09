@@ -1,0 +1,74 @@
+{
+  "rule": "seed42 maximum final validation fixed-task-average macro F1; tie fewer actual duplex bytes then lexicographic id",
+  "candidates": [
+    {
+      "job": {
+        "id": "CIC_IDS_H_8-8-8_s42",
+        "dataset": "CIC_IDS",
+        "arm": "H",
+        "seed": 42,
+        "schedule": [
+          8,
+          8,
+          8
+        ],
+        "role": "budget_candidate",
+        "policy": "balanced",
+        "cap_bytes": 37208796
+      },
+      "val_macro_f1": 97.0527,
+      "duplex_bytes": 34561094
+    },
+    {
+      "job": {
+        "id": "CIC_IDS_H_12-6-6_s42",
+        "dataset": "CIC_IDS",
+        "arm": "H",
+        "seed": 42,
+        "schedule": [
+          12,
+          6,
+          6
+        ],
+        "role": "budget_candidate",
+        "policy": "front",
+        "cap_bytes": 37208796
+      },
+      "val_macro_f1": 95.1693,
+      "duplex_bytes": 34561252
+    },
+    {
+      "job": {
+        "id": "CIC_IDS_H_6-6-12_s42",
+        "dataset": "CIC_IDS",
+        "arm": "H",
+        "seed": 42,
+        "schedule": [
+          6,
+          6,
+          12
+        ],
+        "role": "budget_candidate",
+        "policy": "back",
+        "cap_bytes": 37208796
+      },
+      "val_macro_f1": 95.4404,
+      "duplex_bytes": 34561202
+    }
+  ],
+  "winner": {
+    "id": "CIC_IDS_H_8-8-8_s42",
+    "dataset": "CIC_IDS",
+    "arm": "H",
+    "seed": 42,
+    "schedule": [
+      8,
+      8,
+      8
+    ],
+    "role": "budget_candidate",
+    "policy": "balanced",
+    "cap_bytes": 37208796
+  },
+  "no_candidate_loser_test": true
+}
